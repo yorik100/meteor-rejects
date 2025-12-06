@@ -39,7 +39,6 @@ public class MeteorRejectsAddon extends MeteorAddon {
         modules.add(new AutoCraft());
         modules.add(new AutoExtinguish());
         modules.add(new AutoFarm());
-        modules.add(new AutoGrind());
         modules.add(new AutoLogin());
         modules.add(new AutoPot());
         modules.add(new AutoSoup());
@@ -59,6 +58,7 @@ public class MeteorRejectsAddon extends MeteorAddon {
         modules.add(new CustomPackets());
         modules.add(new ExtraElytra());
         modules.add(new FullFlight());
+        modules.add(new FullNoClip());
         modules.add(new GamemodeNotifier());
         modules.add(new GhostMode());
         modules.add(new Glide());

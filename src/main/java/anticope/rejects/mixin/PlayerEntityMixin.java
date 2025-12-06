@@ -1,6 +1,7 @@
 package anticope.rejects.mixin;
 
 import anticope.rejects.events.OffGroundSpeedEvent;
+import meteordevelopment.meteorclient.systems.modules.Modules;
 import meteordevelopment.meteorclient.MeteorClient;
 import net.minecraft.entity.player.PlayerEntity;
 import org.spongepowered.asm.mixin.Mixin;
